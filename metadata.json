@@ -1,0 +1,6 @@
+{
+  "name": "AY Stack Coffee",
+  "description": "Artisanal Crafted Roasts - An uncompromising pursuit of the perfect roast from high-altitude estates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
